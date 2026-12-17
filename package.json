@@ -1,7 +1,7 @@
 {
   "name": "com.deucarian.progression",
   "version": "0.2.0",
-  "displayName": "Deucarian Progression",
+  "displayName": "KernKit Progression",
   "description": "Pure C# progression foundations for currencies, tracks, rewards, unlocks, research graphs, milestones, snapshots, and deterministic result deltas.",
   "unity": "6000.3",
   "author": {
